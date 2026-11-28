@@ -1,11 +1,15 @@
 package conversor;
 
+import conversor.controlador.ControladorConversor;
+import conversor.modelo.ModeloConversor;
 import conversor.vista.VistaConsola;
 
 import java.util.Scanner;
 
 public class Main {
     static void main(String[] args) {
+        ModeloConversor modelo = new ModeloConversor();
+        ControladorConversor controlador = new ControladorConversor(modelo);
         Scanner teclado = new Scanner(System.in);
 
         while(true) {
@@ -24,7 +28,8 @@ public class Main {
                     return;
                 }
                 case "1" -> {
-                    return;
+                    VistaConsola vista = new VistaConsola(controlador, teclado); // De todas maneras solo hace una cosa el programa, podría pasar directamente la opción.
+                    vista.iniciar();
                 }
                 case "2" -> {
                     System.out.println("Opción no disponile de momento");

@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" spacing="35.0" style="-fx-background-color: #0095D9;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="conversor.vista.VistaConversor">
+   <children>
+      <Label text="GRADOS A CONVERTIR">
+         <font>
+            <Font name="Inter Semi Bold" size="20.0" />
+         </font>
+      </Label>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="25.0">
+         <children>
+            <VBox alignment="CENTER" spacing="8.0">
+               <children>
+                  <Label prefHeight="18.0" text="Grados centígrados" textAlignment="CENTER">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="gradosCelsius" onKeyReleased="#convertirCelsius" />
+               </children></VBox>
+            <Label text="↔">
+               <font>
+                  <Font size="64.0" />
+               </font>
+            </Label>
+            <VBox alignment="CENTER" spacing="8.0">
+               <children>
+                  <Label prefHeight="18.0" prefWidth="121.0" text="Grados fahrenheit" textAlignment="CENTER">
+                     <font>
+                        <Font size="14.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="gradosFahrenheit" onKeyReleased="#convertirFahrenheit" />
+               </children></VBox>
+         </children>
+      </HBox>
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="45.0">
+         <children>
+            <Button mnemonicParsing="false" onAction="#OnCalcular" style="-fx-background-color: white; -fx-background-radius: 15;" text="CALCULAR">
+               <font>
+                  <Font size="20.0" />
+               </font></Button>
+            <Button mnemonicParsing="false" onAction="#OnSalir" style="-fx-background-color: white; -fx-background-radius: 15;" text="SALIR">
+               <font>
+                  <Font size="20.0" />
+               </font></Button>
+         </children>
+      </HBox>
+   </children>
+</VBox>

@@ -3,6 +3,8 @@ package conversor;
 import conversor.controlador.ControladorConversor;
 import conversor.modelo.ModeloConversor;
 import conversor.vista.VistaConsola;
+import conversor.vista.VistaConversorHomepage;
+import javafx.application.Application;
 
 import java.util.Scanner;
 
@@ -32,7 +34,9 @@ public class Main {
                     vista.iniciar();
                 }
                 case "2" -> {
-                    System.out.println("Opción no disponile de momento");
+                    VistaConversorHomepage.setControlador(controlador);
+                    Application.launch(VistaConversorHomepage.class, args);
+                    //System.out.println("Opción no disponible de momento");
                     return;
                 }
                 default -> System.out.println("Seleccion una opción correcta.");

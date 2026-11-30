@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="600.0" spacing="30.0" style="-fx-background-color: #0095D9;" xmlns="http://javafx.com/javafx/17.0.12" xmlns:fx="http://javafx.com/fxml/1" fx:controller="conversor.vista.VistaConversorHomepage">
+   <children>
+      <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@images/maxresdefault.jpg" />
+         </image>
+      </ImageView>
+      <Label text="CONVERSOR DE TEMPERATURAS">
+         <font>
+            <Font name="Inter Semi Bold" size="20.0" />
+         </font>
+      </Label>
+      <Separator opacity="0.0" prefHeight="34.0" prefWidth="595.0" />
+      <Label text="Bienvenido, presiona para continuar">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Label>
+      <Separator layoutX="10.0" layoutY="291.0" opacity="0.0" prefHeight="41.0" prefWidth="597.0" />
+      <Button fx:id="boton_continuar" mnemonicParsing="false" onAction="#OnGoToConversor" style="-fx-background-color: white; -fx-background-radius: 15;" text="CONTINUAR">
+         <font>
+            <Font size="20.0" />
+         </font>
+      </Button>
+   </children>
+</VBox>

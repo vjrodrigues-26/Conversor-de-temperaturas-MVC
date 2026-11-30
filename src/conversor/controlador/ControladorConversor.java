@@ -11,7 +11,8 @@ public class ControladorConversor {
     }
 
     public void recibirDatos(String opcion, String temperatura, VistaConsola vista) {
-        double temp = Double.parseDouble(temperatura);
-
+        double temp = Double.parseDouble(temperatura.replace(",", "."));
+        double resultado = modelo.convertir(temp, opcion);
+        vista.mostrarResultado(resultado);
     }
 }

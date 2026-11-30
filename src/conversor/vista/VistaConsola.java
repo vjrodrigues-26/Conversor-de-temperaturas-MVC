@@ -1,6 +1,7 @@
 package conversor.vista;
 
 import conversor.controlador.ControladorConversor;
+import jdk.swing.interop.SwingInterOpUtils;
 
 import java.util.Scanner;
 
@@ -36,5 +37,9 @@ public class VistaConsola {
                 System.out.println("Escoge una opción válida.");
             }
         }
+    }
+
+    public void mostrarResultado(double temperatura) {
+        System.out.println("Su cálculo es: " + temperatura);
     }
 }
